@@ -1,0 +1,46 @@
+.card{
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.card-heading{
+    margin-bottom: 3.2rem;
+}
+
+.card-img{
+    width: 100%;
+}
+
+.card-name{
+    font-size: 20px;
+}
+.card-details{
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.card-rating{
+    font-size: 12px;
+    margin-bottom: 10px;
+    font-weight: 400;
+}
+.card-btn{
+    background: #67378b;
+    padding: 5px 15px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+.card-box{
+    padding: 0 10px;
+}
+.rating-star{
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+.super-hit{
+    background: greenyellow;
+}
+
+.average{
+    background: red;
+    color: #ffff;
+}
