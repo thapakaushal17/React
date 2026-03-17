@@ -1,7 +1,12 @@
+@import "tailwindcss";
+
+/* ? This file contains global CSS styles that apply to the entire application. It allows you to define styles that should be applied globally, affecting all components within the app */
+/* base rule  */
+
 /* ? This file contains global CSS styles that apply to the entire application. It allows you to define styles that should be applied globally, affecting all components within the app */
 
 /* base rule */
-* {
+/* * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -18,7 +23,7 @@ h3,
 h4,
 h5,
 h6 {
-  color: var(--heading-color);
+  color: black;
   font-family: sans-serif;
   font-weight: 700;
 }
@@ -33,7 +38,7 @@ a,
 label {
   font-size: 1.8rem;
   letter-spacing: 0.1rem;
-  color: var(--para-color);
+  color: black;
   line-height: 1.5;
   font-weight: 400;
 }
@@ -44,10 +49,10 @@ li {
 
 a {
   text-decoration: none;
-}
+} */
 
 /* theme */
-:root {
+/* :root {
   --main-color: #0062ff;
   --supporting-color: #ebf3fe;
   --font-color: #424242;
@@ -59,10 +64,10 @@ a {
   --para-color: #504e4d;
   --bnt-hover-bg-color: #003b99;
   --btn-box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-}
+} */
 
 /* layout */
-.container {
+/* .container {
   max-width: 142rem;
   margin: 0 auto;
   padding: 9.6rem 2.4rem;
@@ -79,4 +84,4 @@ a {
 
 .grid-three-cols {
   grid-template-columns: repeat(3, 1fr);
-}
+} */
